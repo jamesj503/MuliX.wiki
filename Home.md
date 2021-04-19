@@ -1,1 +1,1 @@
-Welcome to the Muli How-to Page. If you are not a dev, go [here!](https://github.com/jamesj503/Muli/wiki/How-to-Download). If you are a dev, go [here!](https://github.com/jamesj503/Muli/wiki/How-to-for-Devs)
+Welcome to the Muli How-to Page. If you are not a dev and are just interested in installing this pack, see [here!](https://github.com/jamesj503/Muli/wiki/How-to-Download) If you are a dev and are interested in helping me expand, go [here!](https://github.com/jamesj503/Muli/wiki/How-to-for-Devs)
