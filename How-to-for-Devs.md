@@ -4,3 +4,5 @@ Our devpack is still in Pre-release, but you can still install it! To quick inst
 
 <br>
 My email is: james.johnston@student.allenisd.org if you want access!
+<br>
+Make sure the subject line is MULIDEV (so I am more likely to answer)
