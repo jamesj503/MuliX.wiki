@@ -1,3 +1,4 @@
+## Old Method
 # Download Instructions:
 <br>
 I recommend using <a href="https://chrome.google.com/webstore/detail/user-javascript-and-css/nbhcbdghjpllgmfilhnhkllmkecfmpld">this Chrome extension.</a> However, you can use any CSS or JS tool you want to (preferably a CSS tool since this is written in CSS, just to avoid issues). I find that this one works the best. (I use it to test my code!)
@@ -13,3 +14,6 @@ The URL is correct; the CSS code is on the right side, not left; and don't forge
 # Please see:
 For those intelligent people who can inject CSS files to a webpage without an extension, go to my latest release and download the .css file! You can also view my timeline and download the most recent (even if it is a pre-release!)
 <br>
+ ## New Method
+
+Watch <a href="https://www.youtube.com/watch?v=oswjtLwCUqg">this</a> YouTube video after downloading our latest update.
